@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<link rel="stylesheet" href="global.css" media="screen">
+		<title>The Unofficial Fix Hater's Club</title>
+	</head>
+	<body>
+	 <div id="wrapper">
+	<header> <h1>About </h1>	</header>
+	<article>
+	<section> <h2> Learn all about Mr. Fix! </h2>	</section>
+
+	<section> <p><sup><em>"Even though I am no better than a beast, don't I have the right to live?" </em></sup>
+
+	<sub>Lorem ipsum dolor sit amet, consectetur adipiscing elit. <strong> Phasellus </strong> mi ante, hendrerit eget lobortis sit amet, faucibus sed dui. Maecenas id sem erat. Sed mattis consectetur volutpat. Fusce volutpat posuere eros, in cursus ex ornare ac. Suspendisse nec augue sit <abbr title="Argentinian Marxists Encouraging T-1000s">amet </abbr> quam tincidunt tempus ac a nulla. Suspendisse at lorem dui. Aenean eget ultrices metus. Pellentesque a eros nec arcu lacinia egestas. Suspendisse potenti. Vestibulum consectetur ultricies sodales. Ut nec quam tortor. Curabitur blandit ullamcorper massa sed pretium. Mauris posuere bibendum erat, non varius tortor. Vestibulum pellentesque, turpis quis gravida pulvinar, elit justo dapibus felis, eget fringilla quam massa ac dolor.</sub>
+	 </p>	</section>
+
+<section>
+<p>And now for something completely different! </p>
+</section>
+
+<p> <a href="https://www.google.ca" title="Visit Google"> Click here to go to Google</a>
+</p>
+ 
+<section>
+<p>I am here.... now!</p>
+</section>
+
+	<ol> 
+	<li> Films that made controversial or poor casting decisions </li>
+	<li> Aged-special effects (espicially if bad for the time) </li>
+	<li> Tired or Controversial Plot-points </li>
+	<li> Behind-the-Scenes fiascos </li>
+	<li> Awful dialogue </li>
+	</ol>
+
+
+	</article>
+
+	<nav> 
+	<ul>
+	 <li><a href="index.html" title="Home">  Home </a> </li>
+	<li> <a href="about.html" title="About"> About </a> </li>
+	<li> <a href="Reviews.html" title=Reviews"> Reviews </a> </li>
+	<li> <a href="contact.html" title="Contact"> Contact </a> </li>
+	</ul>
+	</nav>
+
+	<footer> 
+	<p>&copy; Copyright Jackson Fix 2026 <address> <a href="mailto:fix00001@algonquinlive.com" title="Send email to Jackson">Jackson Fix</a> <br> Send email to fix0001 [at] algonquinlive.com
+	</p>
+	</footer>
+
+
+	</div> <!--This is closing wrapper div tag-->	 
+	</body>
+</html>
